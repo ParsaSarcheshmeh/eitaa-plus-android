@@ -1,3 +1,7 @@
+<p align="center">
+  <strong>🇬🇧 English</strong> • <a href="README.fa.md"><strong>🇮🇷 فارسی (Persian)</strong></a>
+</p>
+
 # Eitaa Plus for Android (`v1.0.1`)
 
 100% Native **Kotlin + Jetpack Compose (Material 3)** Android client powered by a zero-telemetry **Rust JNI core** (`eitaa_plus_core`) — zero WebView, universal multi-ABI (`arm64-v8a`, `armeabi-v7a`, `x86_64`).
